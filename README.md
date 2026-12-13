@@ -8,6 +8,7 @@ The report is done.
 The slides are done.
 Even the performance review is done.
 The meeting, apparently, is optional now.
+The submitted line: "My AI coworker finished the report, the slides and my performance review, then asked if I wanted it to attend the meeting as me too."
 The program writes that single line to entry.txt.
 It verifies the line stays within 200 characters and reads it back.
 

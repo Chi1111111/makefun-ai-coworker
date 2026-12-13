@@ -2,7 +2,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry =
+// The one line this entry submits, written out by the program itself:
+const entry: string =
   "My AI coworker finished the report, the slides and my performance review, then asked if I wanted it to attend the meeting as me too.";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
